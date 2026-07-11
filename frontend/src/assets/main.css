@@ -1,0 +1,204 @@
+:root {
+  --tma-primary: #2d6a4f;
+  --tma-secondary: #52b788;
+  --tma-accent: #f4a261;
+  --tma-dark: #1b4332;
+  --tma-light: #d8f3dc;
+  --tma-danger: #e63946;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar-tma {
+  background: linear-gradient(135deg, var(--tma-dark) 0%, var(--tma-primary) 100%);
+}
+
+.navbar-tma .navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #fff !important;
+  letter-spacing: 1px;
+}
+
+.navbar-tma .nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-tma .nav-link:hover,
+.navbar-tma .nav-link.active {
+  color: var(--tma-accent) !important;
+}
+
+/* Cards */
+.trek-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.trek-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+}
+
+.trek-card .card-header {
+  background: linear-gradient(135deg, var(--tma-primary), var(--tma-secondary));
+  color: white;
+  font-weight: 600;
+  border-bottom: none;
+}
+
+/* Stat cards */
+.stat-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+/* Badges */
+.badge-easy { background-color: #52b788; }
+.badge-moderate { background-color: #f4a261; }
+.badge-hard { background-color: #e63946; }
+
+.badge-open { background-color: #52b788; }
+.badge-closed { background-color: #6c757d; }
+.badge-pending { background-color: #ffc107; color: #000; }
+.badge-approved { background-color: #0d6efd; }
+.badge-completed { background-color: #198754; }
+
+/* Buttons */
+.btn-tma {
+  background: linear-gradient(135deg, var(--tma-primary), var(--tma-secondary));
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-tma:hover {
+  opacity: 0.9;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Hero section */
+.hero-section {
+  background: linear-gradient(135deg, var(--tma-dark) 0%, var(--tma-primary) 60%, var(--tma-secondary) 100%);
+  color: white;
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+}
+
+/* Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, var(--tma-dark) 0%, var(--tma-primary) 100%);
+  min-height: 100vh;
+  width: 240px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  padding-top: 70px;
+}
+
+.sidebar .nav-link {
+  color: rgba(255,255,255,0.75);
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin: 2px 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.router-link-active {
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+.sidebar .nav-link i {
+  width: 22px;
+  margin-right: 8px;
+}
+
+.main-content {
+  margin-left: 240px;
+  padding: 80px 24px 24px;
+  min-height: 100vh;
+}
+
+/* Tables */
+.table-tma thead {
+  background: var(--tma-primary);
+  color: white;
+}
+
+/* Alerts */
+.alert-tma {
+  border-left: 4px solid var(--tma-primary);
+  background: var(--tma-light);
+  color: var(--tma-dark);
+}
+
+/* Loading spinner */
+.spinner-tma {
+  color: var(--tma-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    padding-top: 0;
+  }
+  .main-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+}
+
+/* Page transitions */
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.2s;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}
